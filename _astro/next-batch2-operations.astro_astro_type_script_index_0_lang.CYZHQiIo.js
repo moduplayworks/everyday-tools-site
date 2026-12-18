@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/batch2-operations.D9b40z-I.js","_astro/next-tool.Bz-qNb_U.js","_astro/analytics.CLipAymu.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./next-tool.Bz-qNb_U.js";import{t}from"./preload-helper.oCYlU9a4.js";e(()=>t(()=>import(`./batch2-operations.D9b40z-I.js`),__vite__mapDeps([0,1,2])));
